@@ -14,6 +14,8 @@ dark_foreground = "#98989d"
 light_foreground = "#fbfbfd"
 bright_foreground = "#ffffff"
 
+hyprland_maximized_border = "#a6dcef"
+
 red = "#ff5f4a"
 yellow = "#ffc27a"
 orange = "#ff6a3d"

@@ -2,6 +2,7 @@ local active_border_color = "rgb(f2fcff)"
 local active_shadow_color = "rgb(6fb8e3)"
 local inactive_border_color = "rgba(30486099)"
 local inactive_shadow_color = "rgba(30486077)"
+local maximized_border_color = "rgb(6fa4c9)"
 
 hl.config({
   general = {
@@ -27,4 +28,9 @@ hl.config({
       color_inactive = inactive_shadow_color,
     },
   },
+})
+
+hl.window_rule({
+  match = { fullscreen_state_internal = 1 },
+  border_color = maximized_border_color,
 })

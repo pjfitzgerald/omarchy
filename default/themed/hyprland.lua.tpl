@@ -1,5 +1,6 @@
 local active_border_color = {{ hypr_gradient hyprland_active_border accent }}
 local inactive_border_color = {{ hypr_gradient hyprland_inactive_border rgba(595959aa) }}
+local maximized_border_color = {{ hypr_gradient hyprland_maximized_border yellow }}
 
 hl.config({
   general = {
@@ -15,4 +16,9 @@ hl.config({
       border_inactive = inactive_border_color,
     },
   },
+})
+
+hl.window_rule({
+  match = { fullscreen_state_internal = 1 },
+  border_color = maximized_border_color,
 })
